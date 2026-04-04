@@ -1,0 +1,3 @@
+Patient: PAT-001
+Item: Saline
+Charged: 5000
