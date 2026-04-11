@@ -1,0 +1,7 @@
+[
+  {
+    "patient_id": "PAT-001",
+    "conditions": ["Diabetes"],
+    "allergies": ["Penicillin"]
+  }
+]
