@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MedAudit Pro — Clinical Compliance Platform</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+
+  <!-- Stylesheet (separate file) -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="glow-orb teal"></div>
+<div class="glow-orb blue"></div>
+
+<!-- ═══ NAVIGATION ═══ -->
+<nav>
+  <div class="nav-logo">
+    <div class="dot"></div>
+    MedAudit <em>Pro</em>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#">Dashboard</a></li>
+    <li><a href="#">Audits</a></li>
+    <li><a href="#">Reports</a></li>
+    <li><a href="#">Analytics</a></li>
+    <li><a href="#">Compliance</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="btn-ghost">Help</button>
+    <button class="btn-primary">+ New Audit</button>
+  </div>
+</nav>
+
+<!-- ═══ APP LAYOUT ═══ -->
+<div class="app-layout">
+
+  <!-- ── LEFT SIDEBAR ── -->
+  <aside class="sidebar">
+    <div class="sidebar-section-label">Overview</div>
+    <a class="sidebar-item active" href="#">
+      <span class="sidebar-icon">⬡</span> Dashboard
+    </a>
+    <a class="sidebar-item" href="#">
+      <span class="sidebar-icon">◈</span> Pending Audits
+      <span class="sidebar-badge danger">7</span>
+    </a>
+    <a class="sidebar-item" href="#">
+      <span class="sidebar-icon">◎</span> Active Reviews
+      <span class="sidebar-badge">12</span>
+    </a>
+
+    <div class="sidebar-section-label">Audit Types</div>
+    <a class="sidebar-item" href="#">
+      <span class="sidebar-icon">⊞</span> Medical Coding
+    </a>
+    <a class="sidebar-item" href="#">
+      <span class="sidebar-icon">⊟</span> Clinical Quality
+    </a>
+    <a class="sidebar-item" href="#">
+      <span class="sidebar-icon">⊠</span> CQC Compliance
+      <span class="sidebar-badge warn">3</span>
+    </a>
+    <a class="sidebar-item" href="#">
+      <span class="sidebar-icon">⊡</span> Infection Control
+    </a>
+    <a class="sidebar-item" href="#">
+      <span class="sidebar-icon">◆</span> Billing & Claims
+    </a>
+
+    <div class="sidebar-section-label">Tools</div>
+    <a class="sidebar-item" href="#">
+      <span class="sidebar-icon">◐</span> AI Risk Detector
+    </a>
+    <a class="sidebar-item" href="#">
+      <span class="sidebar-icon">◑</span> Audit Workspace
+    </a>
+    <a class="sidebar-item" href="#">
+      <span class="sidebar-icon">◒</span> Report Builder
+    </a>
+    <a class="sidebar-item" href="#">
+      <span class="sidebar-icon">◓</span> Settings
+    </a>
+  </aside>
+
+  <!-- ── MAIN CONTENT ── -->
+  <main class="main">
+
+    <div class="page-header">
+      <div>
+        <div class="breadcrumb">Home / <span>Dashboard</span></div>
+        <h1 class="page-title">Compliance <span>Overview</span></h1>
+        <div class="page-subtitle">Q2 2025 · Cycle: Apr 01 — Jun 30 · ICD-10 Enforced</div>
+      </div>
+      <div style="display:flex; gap:0.5rem; align-items:center;">
+        <span class="tag">PDSA Active</span>
+        <span class="tag">ICD-10</span>
+        <button class="btn-ghost">↓ Export</button>
+      </div>
+    </div>
+
+    <!-- STAT CARDS -->
+    <div class="stats-grid">
+      <div class="stat-card teal">
+        <div class="stat-label">Overall Compliance Rate</div>
+        <div class="stat-value">94.2%</div>
+        <div class="stat-delta up">↑ 2.1% vs last cycle</div>
+      </div>
+      <div class="stat-card blue">
+        <div class="stat-label">Audits Completed</div>
+        <div class="stat-value">318</div>
+        <div class="stat-delta up">↑ 41 this month</div>
+      </div>
+      <div class="stat-card warn">
+        <div class="stat-label">Pending Review</div>
+        <div class="stat-value">47</div>
+        <div class="stat-delta down">↑ 5 since yesterday</div>
+      </div>
+      <div class="stat-card danger">
+        <div class="stat-label">High-Risk Claims</div>
+        <div class="stat-value">12</div>
+        <div class="stat-delta down">AI flagged today</div>
+      </div>
+    </div>
+
+    <!-- TWO COLUMN: Audit Queue + Chart -->
+    <div class="two-col">
+
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">Active Audit Queue</div>
+          <a class="panel-action" href="#">View all →</a>
+        </div>
+        <table class="audit-table">
+          <thead>
+            <tr>
+              <th>Audit ID</th>
+              <th>Type</th>
+              <th>Score</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="font-family:'DM Mono',monospace;font-size:0.72rem;color:var(--accent2)">AUD-2041</td>
+              <td>Medical Coding</td>
+              <td>
+                <div class="score-bar-wrap">
+                  <div class="score-bar"><div class="score-bar-fill bar teal" style="width:92%;height:100%"></div></div>
+                  <span class="score-text" style="color:var(--accent)">92%</span>
+                </div>
+              </td>
+              <td><span class="status-pill active">Active</span></td>
+            </tr>
+            <tr>
+              <td style="font-family:'DM Mono',monospace;font-size:0.72rem;color:var(--accent2)">AUD-2038</td>
+              <td>CQC Compliance</td>
+              <td>
+                <div class="score-bar-wrap">
+                  <div class="score-bar"><div class="score-bar-fill bar" style="width:67%;height:100%;background:var(--warn)"></div></div>
+                  <span class="score-text" style="color:var(--warn)">67%</span>
+                </div>
+              </td>
+              <td><span class="status-pill pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td style="font-family:'DM Mono',monospace;font-size:0.72rem;color:var(--accent2)">AUD-2031</td>
+              <td>Clinical Quality</td>
+              <td>
+                <div class="score-bar-wrap">
+                  <div class="score-bar"><div class="score-bar-fill bar blue" style="width:88%;height:100%"></div></div>
+                  <span class="score-text" style="color:var(--accent2)">88%</span>
+                </div>
+              </td>
+              <td><span class="status-pill review">In Review</span></td>
+            </tr>
+            <tr>
+              <td style="font-family:'DM Mono',monospace;font-size:0.72rem;color:var(--accent2)">AUD-2029</td>
+              <td>Billing Audit</td>
+              <td>
+                <div class="score-bar-wrap">
+                  <div class="score-bar"><div class="score-bar-fill bar" style="width:98%;height:100%;background:var(--success)"></div></div>
+                  <span class="score-text" style="color:var(--success)">98%</span>
+                </div>
+              </td>
+              <td><span class="status-pill complete">Complete</span></td>
+            </tr>
+            <tr>
+              <td style="font-family:'DM Mono',monospace;font-size:0.72rem;color:var(--accent2)">AUD-2022</td>
+              <td>Infection Control</td>
+              <td>
+                <div class="score-bar-wrap">
+                  <div class="score-bar"><div class="score-bar-fill bar" style="width:54%;height:100%;background:var(--danger)"></div></div>
+                  <span class="score-text" style="color:var(--danger)">54%</span>
+                </div>
+              </td>
+              <td><span class="status-pill pending">Pending</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">Monthly Compliance Trend</div>
+          <a class="panel-action" href="#">Analytics →</a>
+        </div>
+        <div class="chart-wrap">
+          <div style="display:flex;gap:1rem;margin-bottom:1rem;">
+            <div style="display:flex;align-items:center;gap:5px;font-size:0.7rem;color:var(--muted)">
+              <div style="width:10px;height:10px;border-radius:2px;background:var(--accent)"></div> Coding
+            </div>
+            <div style="display:flex;align-items:center;gap:5px;font-size:0.7rem;color:var(--muted)">
+              <div style="width:10px;height:10px;border-radius:2px;background:var(--accent2)"></div> Clinical
+            </div>
+          </div>
+          <div class="chart-bars">
+            <div class="bar-group"><div class="bar teal" style="height:72%"></div><div class="bar blue" style="height:60%"></div><div class="bar-label">Jan</div></div>
+            <div class="bar-group"><div class="bar teal" style="height:78%"></div><div class="bar blue" style="height:68%"></div><div class="bar-label">Feb</div></div>
+            <div class="bar-group"><div class="bar teal" style="height:75%"></div><div class="bar blue" style="height:72%"></div><div class="bar-label">Mar</div></div>
+            <div class="bar-group"><div class="bar teal" style="height:82%"></div><div class="bar blue" style="height:77%"></div><div class="bar-label">Apr</div></div>
+            <div class="bar-group"><div class="bar teal" style="height:88%"></div><div class="bar blue" style="height:82%"></div><div class="bar-label">May</div></div>
+            <div class="bar-group"><div class="bar teal" style="height:94%"></div><div class="bar blue" style="height:89%"></div><div class="bar-label">Jun</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TWO COLUMN: Findings + ICD-10 -->
+    <div class="two-col full-panel">
+
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">Recent Findings</div>
+          <a class="panel-action" href="#">All findings →</a>
+        </div>
+        <div class="findings-list">
+          <div class="finding-item">
+            <div class="finding-icon danger">⚠</div>
+            <div class="finding-body">
+              <div class="finding-title">Upcoding detected — PT-00482</div>
+              <div class="finding-meta">ICD-10: Z87.39 · Claim #CLM-9931 · Coder: R. Singh</div>
+            </div>
+            <div class="finding-action">Review</div>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon warn">◐</div>
+            <div class="finding-body">
+              <div class="finding-title">Missing documentation — OP visit note</div>
+              <div class="finding-meta">Ward 4B · Dr. Mehta · 10 Apr 2025</div>
+            </div>
+            <div class="finding-action">Flag</div>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon info">◈</div>
+            <div class="finding-body">
+              <div class="finding-title">Concurrent audit initiated — Cardiology</div>
+              <div class="finding-meta">AUD-2041 · 8 records under real-time review</div>
+            </div>
+            <div class="finding-action">Monitor</div>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon ok">✓</div>
+            <div class="finding-body">
+              <div class="finding-title">Billing reconciliation passed — Q1 close</div>
+              <div class="finding-meta">Finance · 318 claims · Zero discrepancies</div>
+            </div>
+            <div class="finding-action">Archive</div>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon danger">⚠</div>
+            <div class="finding-body">
+              <div class="finding-title">Denial pattern: modifier 25 overuse</div>
+              <div class="finding-meta">AI Detected · 6 claims · Payer: BlueCross</div>
+            </div>
+            <div class="finding-action">Dispute</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">ICD-10 Code Verification</div>
+          <a class="panel-action" href="#">Full codebook →</a>
+        </div>
+        <div class="icd-ticker">
+          <div class="icd-ticker-header">
+            <span>Code</span><span>Description</span><span>Status</span>
+          </div>
+          <div class="icd-row">
+            <span class="icd-code">J18.9</span>
+            <span class="icd-desc">Pneumonia, unspecified organism</span>
+            <span class="icd-flag ok">● Verified</span>
+          </div>
+          <div class="icd-row">
+            <span class="icd-code">Z87.39</span>
+            <span class="icd-desc">Personal history of other musculoskeletal disorders</span>
+            <span class="icd-flag err">● Flagged</span>
+          </div>
+          <div class="icd-row">
+            <span class="icd-code">E11.65</span>
+            <span class="icd-desc">Type 2 diabetes mellitus with hyperglycemia</span>
+            <span class="icd-flag ok">● Verified</span>
+          </div>
+          <div class="icd-row">
+            <span class="icd-code">I25.10</span>
+            <span class="icd-desc">Atherosclerotic heart disease of native coronary artery</span>
+            <span class="icd-flag warn">● Review</span>
+          </div>
+          <div class="icd-row">
+            <span class="icd-code">F32.9</span>
+            <span class="icd-desc">Major depressive disorder, single episode, unspecified</span>
+            <span class="icd-flag ok">● Verified</span>
+          </div>
+          <div class="icd-row">
+            <span class="icd-code">M54.5</span>
+            <span class="icd-desc">Low back pain</span>
+            <span class="icd-flag warn">● Review</span>
+          </div>
+          <div class="icd-row">
+            <span class="icd-code">N18.3</span>
+            <span class="icd-desc">Chronic kidney disease, stage 3</span>
+            <span class="icd-flag ok">● Verified</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ── RIGHT PANEL ── -->
+  <aside class="right-panel">
+
+    <!-- AI Risk Feed -->
+    <div>
+      <div class="widget-title">⬡ AI Risk Detector</div>
+      <div class="risk-item">
+        <div class="risk-header">
+          <span class="risk-id">CLM-9931</span>
+          <span class="risk-level high">High</span>
+        </div>
+        <div class="risk-desc">Upcoding pattern detected across 3 consecutive billing cycles</div>
+        <div class="risk-code">Z87.39 · Modifier 59 · $4,200 at risk</div>
+      </div>
+      <div class="risk-item">
+        <div class="risk-header">
+          <span class="risk-id">CLM-9918</span>
+          <span class="risk-level medium">Medium</span>
+        </div>
+        <div class="risk-desc">Duplicate claim submission flagged by payer crosscheck</div>
+        <div class="risk-code">J18.9 · $1,100 duplicate</div>
+      </div>
+      <div class="risk-item">
+        <div class="risk-header">
+          <span class="risk-id">CLM-9904</span>
+          <span class="risk-level low">Low</span>
+        </div>
+        <div class="risk-desc">Minor documentation gap — addendum recommended</div>
+        <div class="risk-code">E11.65 · Outpatient encounter</div>
+      </div>
+    </div>
+
+    <!-- PDSA Cycle -->
+    <div>
+      <div class="widget-title">◎ PDSA Audit Cycle</div>
+      <div class="pdsa-grid">
+        <div class="pdsa-cell p">
+          <div class="pdsa-letter">P</div>
+          <div class="pdsa-word">Plan</div>
+          <div class="pdsa-desc">Define standards & objectives</div>
+        </div>
+        <div class="pdsa-cell d">
+          <div class="pdsa-letter">D</div>
+          <div class="pdsa-word">Do</div>
+          <div class="pdsa-desc">Collect & record data</div>
+        </div>
+        <div class="pdsa-cell s">
+          <div class="pdsa-letter">S</div>
+          <div class="pdsa-word">Study</div>
+          <div class="pdsa-desc">Analyse & compare findings</div>
+        </div>
+        <div class="pdsa-cell a">
+          <div class="pdsa-letter">A</div>
+          <div class="pdsa-word">Act</div>
+          <div class="pdsa-desc">Implement change & re-audit</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Activity Feed -->
+    <div>
+      <div class="widget-title">◑ Recent Activity</div>
+      <div class="activity-item">
+        <div class="activity-avatar" style="background:var(--accent)">RS</div>
+        <div class="activity-body">
+          <div class="activity-text">R. Singh flagged claim CLM-9931 for upcoding review</div>
+          <div class="activity-time">2 min ago · Coding Audit</div>
+        </div>
+      </div>
+      <div class="activity-item">
+        <div class="activity-avatar" style="background:var(--accent2)">AM</div>
+        <div class="activity-body">
+          <div class="activity-text">A. Mehta completed AUD-2029 — Billing Audit passed</div>
+          <div class="activity-time">18 min ago · Billing</div>
+        </div>
+      </div>
+      <div class="activity-item">
+        <div class="activity-avatar" style="background:var(--warn);color:#0a0d10">KP</div>
+        <div class="activity-body">
+          <div class="activity-text">AI detected denial pattern across 6 modifier-25 claims</div>
+          <div class="activity-time">1 hr ago · AI Detector</div>
+        </div>
+      </div>
+      <div class="activity-item">
+        <div class="activity-avatar" style="background:var(--success);color:#0a0d10">SL</div>
+        <div class="activity-body">
+          <div class="activity-text">S. Liu initiated concurrent audit — Cardiology Ward</div>
+          <div class="activity-time">3 hrs ago · Clinical Audit</div>
+        </div>
+      </div>
+    </div>
+
+  </aside>
+
+</div><!-- end app-layout -->
+
+</body>
+</html>
